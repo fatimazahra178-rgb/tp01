@@ -7,18 +7,13 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>  
-  <h1>Formulaire d'inscription</h1>
-  <from>
-    <label>Nom :</label>
-    <input type="text" placeholder="votre nom"
-      <br<br>
-  <br><br><label>Email :</label>
-    <input type="email"  placeholder="votre email"
-      <br><br>
-    <br><label>Mot de passe :</label>
-    <input type="mot de passe" placeholder="votre mot de passe"
-      <br><br><br>
-      <button type="submit">Envoyez</button>
+  <from action ="irrigation.php" method="get">
+    <label for="agri">Agriculteur :</label>
+    <input type="text" id="agriculteur" name="agri"><br><br>
+    <label for="mdp">Code de la pompe :</label>
+    <input type="password" id="mdp" name="mdp"><br>
+    <label for="surf">Surface (ha) :</label>
+    <input>
   </from>
 </body>
 </html>
