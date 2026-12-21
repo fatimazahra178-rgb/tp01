@@ -11,9 +11,32 @@
     <label for="agri">Agriculteur :</label>
     <input type="text" id="agriculteur" name="agri"><br><br>
     <label for="mdp">Code de la pompe :</label>
-    <input type="password" id="mdp" name="mdp"><br>
+    <input type="password" id="mdp" name="mdp"><br><br>
     <label for="surf">Surface (ha) :</label>
-    <input>
+    <input type="number" id="surf" min="100" max="1"><br><br>
+    <label for="mail">Email :</label>
+    <input type="mail" id="mail" name="mail"><br><br>
+    Mode:
+    <input type="radio" id="auto" name="mode1" value="auto"><br><br>
+    <label for="auto">Automatique</label>
+    <input type="radio" id="manu" name="mode2" value="manuel">
+    <label for="manu">Manuel</label><br><br>
+    <label for="culture">Culture :</label>
+    <select id="culture" name="culture">
+      <option value="olivier">Olivier</option>
+      <option>Palmier dattier</option>
+    </select><br>
+    <label for="capteur :"></label><br>
+    <input list="sondes" id="capteur" name="capteur">
+    <datalist id="sondes">
+      <option value="Humidité">
+      <option value="Température">
+    </datalist><br><br>
+    <label for="parcelle">Parcelle :</label>
+    <input type="text" id="parcelle" name="parcelle" pattern="P-[0-9]{2}"><br><br>
+    <label for="remarque">Remarque :</label><br>
+    <textarea id="parcelle" name="remarque"></textarea><br>
   </from>
+  <input type="sumbit" value="Démarrer l'arrosage">
 </body>
 </html>
